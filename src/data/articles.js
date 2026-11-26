@@ -2,6 +2,13 @@
 // itself; this list drives the hub page, footer, and cross-linking.
 export const articles = [
   {
+    slug: 'turning-over-a-rental-in-winter',
+    title: 'Turning Over a Rental in Winter: What Changes',
+    description:
+      'A winter rental turnover moves fast when you keep the heat on, plan paint and flooring around temperature, and test the heating system before move in.',
+    audience: 'Landlords and property managers with a unit coming open this winter',
+  },
+  {
     slug: 'wood-rot-repair-cost-trim-siding',
     title: 'Wood Rot Repair on Trim and Siding: What Drives Cost',
     description:
