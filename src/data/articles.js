@@ -2,6 +2,13 @@
 // itself; this list drives the hub page, footer, and cross-linking.
 export const articles = [
   {
+    slug: 'wood-rot-repair-cost-trim-siding',
+    title: 'Wood Rot Repair on Trim and Siding: What Drives Cost',
+    description:
+      'What moves the cost of wood rot repair on trim, sills, fascia and siding, how to spot rot that goes deeper, and when to patch, replace or switch to PVC.',
+    audience: 'Homeowners, landlords and property managers',
+  },
+  {
     slug: 'repaint-or-touch-up-between-tenants',
     title: 'Repaint or Touch Up Between Tenants? How to Decide',
     description:
