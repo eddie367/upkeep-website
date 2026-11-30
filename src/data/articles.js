@@ -2,6 +2,13 @@
 // itself; this list drives the hub page, footer, and cross-linking.
 export const articles = [
   {
+    slug: 'paint-or-replace-kitchen-cabinets-rental',
+    title: 'Paint or Replace Kitchen Cabinets in a Rental?',
+    description:
+      'Paint, reface, or replace rental kitchen cabinets? Check the boxes, the layout and the countertops first. A clear way to pick the right option.',
+    audience: 'Landlords and property managers',
+  },
+  {
     slug: 'subfloor-repair-cost-rental-soft-spots',
     title: 'Subfloor Repair in a Rental: What Drives the Cost',
     description:
