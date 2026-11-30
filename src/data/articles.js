@@ -2,6 +2,13 @@
 // itself; this list drives the hub page, footer, and cross-linking.
 export const articles = [
   {
+    slug: 'subfloor-repair-cost-rental-soft-spots',
+    title: 'Subfloor Repair in a Rental: What Drives the Cost',
+    description:
+      'Soft spot by the toilet or tub? The six things that drive a rental subfloor repair cost, how to read the quote, and why the turn is the time to fix it.',
+    audience: 'Landlords and property managers',
+  },
+  {
     slug: 'turning-over-a-rental-in-winter',
     title: 'Turning Over a Rental in Winter: What Changes',
     description:
