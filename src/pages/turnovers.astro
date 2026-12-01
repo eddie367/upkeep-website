@@ -25,7 +25,7 @@ import { tiers } from '../data/turnovers.js';
         {tiers.map((t) => (
           <div class={`card tier${t.featured ? ' featured' : ''}`}>
             {t.featured && <span class="flag">Most Popular</span>}
-            <h3>{t.name}</h3>
+            <h2 class="h3">{t.name}</h2>
             <p class="for">{t.for}</p>
             <ul class="checks">
               {t.includes.map((i) => <li>{i}</li>)}

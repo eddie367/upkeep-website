@@ -45,7 +45,7 @@ const schema = {
         {articles.map((a) => (
           <a class="card" href={`/articles/${a.slug}/`}>
             <span class="eyebrow" style="margin-bottom: 6px;">{a.audience}</span>
-            <h3>{a.title}</h3>
+            <h2 class="h3">{a.title}</h2>
             <p>{a.description}</p>
             <span class="more">Read the article →</span>
           </a>

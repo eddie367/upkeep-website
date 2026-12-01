@@ -23,7 +23,7 @@ import { trades } from '../../data/trades.js';
       <div class="grid grid-3">
         {trades.map((t) => (
           <a class="card" href={`/services/${t.slug}/`}>
-            <h3>{t.name}</h3>
+            <h2 class="h3">{t.name}</h2>
             <p>{t.short}</p>
             <span class="more">See {t.name} services →</span>
           </a>
