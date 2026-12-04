@@ -1,0 +1,51 @@
+{
+  "name": "Upkeep Property Maintenance",
+  "origin": "https://www.upkeeppropertymaintenance.com",
+  "summary": "Upkeep Property Maintenance is a licensed and insured property maintenance company serving Middle Tennessee landlords, property managers, real estate agents and homeowners. One crew handles rental turnovers, inspection repair lists, painting, flooring, decks and fences and the other trades a property needs, through one point of contact.",
+  "notes": [
+    "Service area: Nashville and Middle Tennessee.",
+    "Work starts with a work order request on the site or a call to 615-732-3499.",
+    "Every job is quoted before work begins. The site does not publish rates.",
+    "The articles are general information for rental owners and homeowners, not legal advice."
+  ],
+  "exclude": [
+    "^/privacy",
+    "^/terms",
+    "thank-you",
+    "^/404"
+  ],
+  "sections": [
+    {
+      "title": "Start here",
+      "paths": [
+        "/",
+        "/our-process/",
+        "/turnovers/",
+        "/work-order/",
+        "/about/",
+        "/faq/"
+      ]
+    },
+    {
+      "title": "Who we work with",
+      "paths": [
+        "/property-managers/",
+        "/real-estate-agents/",
+        "/homeowners/",
+        "/tenants/"
+      ]
+    },
+    {
+      "title": "Services",
+      "match": "^/services/"
+    },
+    {
+      "title": "Service area",
+      "match": "^/service-area/"
+    },
+    {
+      "title": "Articles",
+      "match": "^/articles/"
+    }
+  ]
+}
