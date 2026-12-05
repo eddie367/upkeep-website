@@ -2,6 +2,10 @@
   command = "npm run build"
   publish = "dist"
 
+# Astro 7 needs Node 22.23.4 or newer. Pin the build so Netlify never falls back to an older default.
+[build.environment]
+  NODE_VERSION = "24"
+
 # Security headers (12/1/26 security pass). Same set the home buyer sites use.
 [[headers]]
   for = "/*"

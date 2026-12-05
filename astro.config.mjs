@@ -28,6 +28,9 @@ function lastmodFor(url) {
 
 export default defineConfig({
   site: 'https://www.upkeeppropertymaintenance.com',
+  // Astro 7 strips spaces between inline elements by default ('jsx'). Keep the
+  // HTML-aware behavior these templates were written for.
+  compressHTML: true,
   integrations: [
     sitemap({
       // the form's thank-you page is noindex and has no reason to be in the sitemap
